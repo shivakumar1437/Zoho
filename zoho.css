@@ -1,0 +1,1267 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    
+}
+body{
+    
+    /* height: 40000px; */
+    background-color: #fff2e0;
+    
+    
+}
+header{
+    height: 75px;
+    background-color: white;
+    
+}
+header>section{
+    height: 75px;
+     display: flex;
+     padding: 0px 30px;
+     border-bottom: 1px solid lightgray;
+}
+main>section{
+    height: 69px;
+     padding: 0px 30px;
+}
+header>section>div{
+    height: 70px;
+}
+header #img1{
+    height: 65px;
+    width: 100px;
+}
+main #img2{
+    width: 106px;
+    height: 69px;
+}
+header #list{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    height: 40px;
+    color: #010101;
+}
+header #list>li{
+    font-size: 15px;
+    font-family: Zoho_Puvi_Regular,sans-serif;
+}
+header>section>div>aside>p{
+    font-size: 16px;
+}
+header>section>div>p{
+    color: #e42527;
+    font-weight: 600;
+}
+header #top-nav{
+    display: flex;
+    align-items: center;
+    width: 50%;
+    /* justify-content: space-between; */
+
+}
+header #top-nav+div{
+    width: 50%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+}
+header #top-nav+div>aside{
+    display: flex;
+    justify-content: center;
+    gap: 7px;
+}
+main #bottom-nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+main #ul{
+    display: flex;
+    
+    list-style-type: none;
+    height: 67px;
+    /* border: 2px solid; */
+    width: 90%;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 70px;
+}
+main #ul>li{
+    font-size: 16px;
+    font-family: Zoho_Puvi_Regular,sans-serif;
+}
+main>section>div>article{
+    /* border: 2px solid red; */
+    display: flex;
+    width: 85%;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+}
+main>section>div>article button{
+    width: 171px;
+    height: 37px;
+    border-radius: 20px;
+    background-color: #e42527;
+    color: white;
+    border:  none;
+    font-size: 16px;
+    font-weight: 550;
+
+}
+main>#nav{
+    
+    position: absolute;
+    position: fixed;
+    width: 100%;
+   
+}
+main{
+    background-image: url("./asserts/crm-banner-bg\ \(1\).jpg");
+    height: 1000px;
+    position: relative;
+    background-size: cover;
+    border-bottom-left-radius: 8%;
+    border-bottom-right-radius: 8%;
+
+}
+main #nav {
+    position: sticky;
+    top: 0; 
+    background-color: white;
+}
+main #nav {
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+main>article{
+    /* border: 2px solid blue; */
+    height: 933px;
+    padding-top: 40px;
+    /* width: 80%; */
+    
+}
+main>article>div>h1{
+    /* height: 158px; */
+    
+    width: 70%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 110px;
+    color: #0067ff;
+    font-family: zoho_Puvi_Semibold,sans-serif;
+    line-height: 100px;
+}
+main>article>div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center;
+    text-align: center;
+}
+main>article>div>p{
+    /* height: 158px; */
+    width: 75%;
+    /* display: flex; */
+    /* justify-content: center; */
+    /* align-items: center; */
+    padding-top: 35px;
+    font-size: 31px;
+    color: #343434;
+    letter-spacing: 1px;
+    line-height: 37px;
+    font-family: zoho_Puvi_Semibold,sans-serif;
+}
+main>article>aside{
+    /* border: 2px solid red; */
+    height: 535px;
+    margin-top: 46px;
+    /* position: relative; */
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-end;
+}
+main>article>aside>#form{
+    /* border: 2px solid red; */
+    height: 575px;
+    width: 425px;
+    background-color: #fff2e0;
+   
+    margin-bottom: -10%;
+    border-top-right-radius: 20%;
+    border-top-left-radius: 20%;
+}
+main>article>aside> #sp1{
+  /* border: 2px solid green; */
+    height: 199px;
+    width: 200px;
+    box-shadow: #fff2e0 65px 65px 0px -30px;
+    border-radius: 50%; 
+}
+
+main>article>aside> #sp1+div+#sp2{
+    height: 200px;
+    width: 200px;
+    box-shadow: #fff2e0 -65px 65px 0px -30px;
+    border-radius: 50%; 
+    /* border: 2px solid blue; */
+    
+}
+main>article>aside>header>div>img{
+    height: 107px;
+    width: 107px;
+    border-radius: 55%;
+}
+main>article>aside>header{
+    display: flex;
+    justify-content: space-between;
+    /* border: 2px solid; */
+    height: 200px;
+    width: 95%;
+    position: absolute;
+    z-index: 10;
+    top: 67%;
+    background-color: transparent;
+}
+main>article>aside>header>div{
+    width: 31%;
+    display: flex;
+    justify-content: flex-start;
+    /* border: 2px solid; */
+    align-items: center;
+    gap: 10px;
+}
+main>article>aside>header>div>div>p{
+    font-size: 16px;
+    font-size:16px ;
+    font-weight: 550;
+}
+main>article>aside #form{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+align-items: center;
+    padding: 50px 30px;
+     text-align: center;
+     gap: 20px;
+}
+main>article>aside #form h2{
+   
+    font-size: 20px;
+    width: 55%;
+}
+main>article>aside #form #sk{
+    height: 10px;
+    width: 10px;
+}
+main>article>aside #form>form>input{
+    border: 2px solid #d9b58f;
+    border-radius: 25px;
+    height: 45px;
+    width: 350px;
+    padding: 14px 12px 14px 20px;
+}
+main>article>aside #form>form>p{
+    text-align: left;
+    margin: 4px;
+    color: red;
+    font-size: 14px;
+}
+main>article>aside #form>form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* align-items: center; */
+    gap: 5px;
+}
+#form>form>div{
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+#form>form>div+div{
+    display: flex;
+
+    justify-content: center;
+}
+#form>form>div+div>button{
+    height: 50px;
+    width: 65%;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    font-size: 15px;
+    font-weight: 550;
+    background-color: #e42527;
+    margin: 20px 0px ;
+}
+#form p{
+    display: flex;
+     /* justify-content: center; */
+    align-items: center;
+    gap: 10px;
+    /* text-align: left; */
+    /* border: 2px solid; */
+
+}
+#form p>img{
+    height: 35px;
+    border-radius: 20PX;
+    width: 60px;
+}
+#form p>img+img{
+    height: 31px;
+    width: 55px;
+}
+#trust{
+    margin-top: 20%;
+    background-color: #fff2e0;
+    height: 527px;
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#trust>h2{
+    font-size: 36px;
+    font-family: sans-serif;
+    font-weight: 300;
+}
+#trust >div{
+    /* border: 2px solid blue; */
+    height: 126px;
+    padding: 45px 0px 0px;
+    display: flex;
+    justify-content: space-evenly;
+    width: 75%;
+}
+#trust >div>img{
+
+    height: 65px;
+    width: 165px;
+    border-radius: 40px;
+}
+#team{
+    /* border:2px solid; */
+    display: flex;
+    height:350px;
+    justify-content: center;
+    
+}
+#team>div{
+    /* border:2px solid ; */
+    width:50%;
+    height:400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-direction: column;
+
+    gap:30px;
+}
+#team h2{
+    /* border:2px solid red; */
+    font-family: sans-serif;
+    font-size: 60px;
+    color:blue;
+    
+    width:100%;
+    text-align: center;
+   
+}
+#team #p1{
+    /* border:2px solid blue; */
+    font-size: 20px;
+    
+     width:100%;
+     text-align: center;
+     letter-spacing: 1px;
+     line-height: 27px;
+
+}
+#team #p2{
+    /* border:2px solid blue; */
+    font-size: 20px;
+    text-align: center;
+    color:blue
+}
+#but{
+    /* border:2px solid black; */
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap:20px;
+    height:300px;
+
+}
+#but> article{
+    /* border:2px solid blue; */
+    display: flex;
+    justify-content: center;
+    gap:30px;
+}
+#but >article>p{
+    /* border:2px solid red; */
+    font-size: 17px;
+    background-color: white;
+    height:45px;
+    width:210px;
+    padding:7px;
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+     box-shadow: 0 8px 7px rgba(0, 0, 0, 0.1);
+    
+    
+}
+#but>span{
+    /* border:2px solid green; */
+    font-size: 25px;
+    margin-top: 20px;
+    text-align: center;
+     margin: 0px 240px;
+     width: 52%;
+    
+}
+#ss{
+    /* border:2px solid ; */
+    height:650px;
+   display: flex;
+   justify-content: center;
+}
+#ss>div{
+     /* border:2px solid ; */
+    height:640px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+#ss>div>video{
+    height: 635px;
+    border-radius: 20px;
+}
+#cards{
+    margin-top: 40px;
+    display: flex;
+    height: 650px;
+    flex-direction: column;
+    
+}
+#cards>h2{  
+    text-align: center;
+    font-size: 36px;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+    font-weight: 300;
+}
+#cards>section{
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+#cards>section>div{
+    width: 21%;
+    height: 90%;
+    background-color: #ffebcf;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: space-between;
+    border-radius: 30px;
+    padding-top: 25px;
+
+}
+#cards>section>div> .sk{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+#cards .top-img{
+    width: 50%;
+    height: 35px;
+}
+#cards .img3{
+    width: 40%;
+    height: 35px;
+    padding-left: 10px;
+}
+#cards .img2{
+    width: 20%;
+    height: 35px;
+    padding-left: 10px;
+}
+#cards .img1{
+    width: 60%;
+    height: 35px;
+    padding-left: 10px;
+}
+#cards .b-img{
+    width: 90px;
+    height:90px;
+    
+}
+#cards .card-b{
+    display: flex;
+    align-items: center;
+    padding: 0px 16px;
+   
+    gap: 10px;
+    margin: 0px 0px 15px 0px;
+    
+}
+#cards .bg{
+    background-color: #ffe2ba;
+}
+#cards>section>div>div>p{
+    font-size: 18px;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+    padding: 0px 16px;
+    font-weight: 550;
+   
+    letter-spacing: 0.6px;
+    line-height: 25px;
+
+}
+#cards>section>div>div>div>h1{
+    font-size: 16px;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+}
+#cards>section>div>div>div>h1{
+    font-size: 14px;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+}
+#ai{
+    height: 450px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-end;
+}
+#ai section{
+    height: 380px;
+    width: 65%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 23px;
+}
+#ai section>img{
+    width: 70px;
+    height: 62px;
+
+}
+#ai section>h2{
+    text-align: center;
+     font-size: 60px;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+    background-image: linear-gradient(90deg, #787cdb, #787cdb, #f85693, #f85693);
+    
+    
+    color: transparent;
+    background-clip: text;
+    background-size: 100%;
+}
+#ai section>span{
+    text-align: center;
+    margin: 0px 45px;
+    padding: 0px 0px 20px;
+     font-size: 20px;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+    line-height: 27px;
+    letter-spacing: .5px;
+}
+#ai section>p{
+     font-size: 16px;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+    color: #0067ff;
+    font-weight: 550;
+
+}
+#box{
+    height: 870px;
+    display: flex;
+
+    justify-content: center;
+    align-items: flex-end;
+
+}
+#box article{
+    height: 700px;
+    width: 85%;
+    display: flex;
+    border-radius: 35px;
+}
+#box article>div{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 65px;
+    background-color: white;
+    gap: 35px;
+    border-radius:35px 0px 0px 35px;
+}
+#box article>div+div{
+    border-radius:0px 35px 35px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    height: 100%;
+    background-image: url("./asserts/bggggggg.webp");
+    background-size: cover;
+    background-position: center;
+}
+#box article>div>h2{
+    font-size: 60px;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+    color: #0067ff;
+    font-weight: 550;
+}
+#box article>div>p{
+    
+    width: 88%;
+    
+    font-size: 26px;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+    line-height: 35px;
+    letter-spacing: 0.8px;
+}
+#box article>div>a{
+    text-decoration: none;
+    color: #0067ff;
+    font-size: 18px;
+    
+}
+#spin{
+    height: 1000px;
+    margin-top: 100px;
+    /* position: relative; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#spin>section> #circle{
+    height: 1000px;
+    transform: rotateX(55deg);
+}
+#spin>section{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#spin>section> #rotate{
+    position: absolute;
+    height: 100%;
+    
+    transform: rotateX(55deg);
+    animation: 3s;
+    animation-timing-function: linear;
+    animation-iteration-count:infinite;
+    animation-name: spin;
+}
+@keyframes spin {
+  from {
+    transform: rotateX(55deg);
+  }
+  to {
+    transform: rotateX(55deg) rotate(360deg);
+  }
+}
+#spin>section> #ic{
+    position: absolute;
+    height: 189px;
+    width: 189px;
+    transform: rotateX(55deg);
+}
+#spin>section> #infi{
+    position: absolute;
+}
+#spin>section>p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    background-color: white;
+    color: #0067ff;
+    height: 64px;
+    text-align: center;
+    letter-spacing: 1px;
+    line-height: 22px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+    box-shadow: 0px 4px 10px rgba(48, 48, 48, 0.534);
+}
+#spin #p1{
+    width: 7%;
+    left: 16%;
+    bottom: 380px;
+}
+#spin #p2{
+    
+    width: 10%;
+    left: 21%;
+    bottom: 510px;
+}
+#spin #p3{
+    
+    width: 5%;
+    height: 45px;
+    left: 34%;
+    bottom: 370px;
+}
+#spin #p4{
+    
+    width: 8%;
+    left: 35%;
+    bottom: 199px;
+}
+#spin #p5{
+    
+    width: 8%;
+    right: 35%;
+    bottom: 199px;
+}
+#spin #p6{
+    
+    width: 10%;
+    right: 36%;
+    bottom: 330px;
+}
+#spin #p7{
+    
+    width: 8%;
+    right: 13.5%;
+    bottom: 450px;
+}
+#spin #p8{
+    height: 45px;
+    width: 9%;
+    right: 28%;
+    bottom: 630px;
+}
+#spin #p9{
+    /* height: 45px; */
+    width: 12%;
+    right: 45%;
+    bottom: 750px;
+}
+#vw360{
+    height: 280px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+#vw360>p{
+    color: #0067ff;
+    font-size: 30px;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+}
+#vw360>h2{
+    color: #0067ff;
+    font-size: 60px;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+}
+#vw360>div{
+    margin-top: 50px;
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+#vw360>div>button{
+    font-size: 18px;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+    color: white;
+    background-color: #e42527;
+    text-transform: uppercase;
+    height: 43px;
+    border: none;
+    font-weight: 600;
+    width: 30%;
+    letter-spacing: 1px;
+    border-radius: 25px;
+}
+#vw360>div>button+button{
+    background-color: black;
+}
+#girl{
+    height: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    position: relative;
+}
+#girl>section{
+    height: 590px;
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    position: relative;
+}
+#girl>section>div{
+    position: absolute;
+    width: 25%;
+    
+    border-top-left-radius: 200px;
+     border-top-right-radius: 200px;
+     
+    
+}
+#girl #d1{
+    background-color: #c9bcfd;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    text-align: center;
+    left: 180px;
+    z-index: 3;
+    height: 60%;
+    width: 25%;
+    gap: 10px;
+}
+#girl #d2{
+    background-color: #b6eefe;
+    height: 83%;
+    left: 450px;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+#girl #d3{
+    background-color: #fed5b0;
+    height: 100%;
+    left: 720px;
+    z-index: 1;
+     display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+#girl #d1>p{
+    font-size: 72px;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+    font-weight: 550;
+}
+#girl #d1>p+p{
+    font-size: 30px;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+    font-weight: 550;
+}
+#girl #d1>p+p+p{
+    font-size: 18px;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+    font-weight: 400;
+}
+#girl #d1>div{
+  
+    width: 100%;
+    height: 27.6%;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+#girl #d1>div>img{
+   
+    height: 131px;
+ 
+}
+#girl #d2>p{
+    font-size: 72px;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+    font-weight: 550;
+}
+#girl #d2>p+p{
+    font-size: 30px;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+    font-weight: 550;
+}
+#girl #d2>p+p+p{
+    font-size: 18px;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+    font-weight: 400;
+}
+#girl #d2>div{
+    width: 100%;
+    height: 20.8%;
+    margin-top: 135px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+#girl #d2>div>img{
+    height: 131px;
+ 
+}
+#girl #d3>p{
+    font-size: 72px;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+    font-weight: 550;
+}
+#girl #d3>p+p{
+    font-size: 30px;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+    font-weight: 550;
+}
+#girl #d3>p+p+p{
+    font-size: 18px;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+    font-weight: 400;
+}
+#girl #d3>div{
+    width: 100%;
+    height: 54%;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+#girl #d3>div>img{
+    position: absolute;
+    height: 100%;
+    top: 3px;
+ 
+}
+#girl>p{
+    font-size: 50px;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+    position: absolute;
+    width: 30%;
+    /* border: 2px solid red; */
+    top: -1.6%;
+    left: 22%;
+}
+#girl>img{
+    height: 130px;
+    position: absolute;
+    width: 17%;
+    /* border: 2px solid red; */
+    top: 19%;
+    left: 24%;
+}
+#take{
+    height: 1100px;
+    display: flex;
+    justify-content: center;
+}
+#take>article{
+    width: 94%;
+    height: 100%;
+    background-image: url("./asserts/bgggggggggggggggggggggggggggggggggggggggg.png");
+    background-size: cover;
+    background-position: center;
+    border-radius: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 30px;
+}
+#take>article>h2{
+    color: #0067ff;
+    font-size: 106px;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+}
+#take>article>img{
+    width: 90%;
+    margin-top: 160px;
+}
+#take>article>button{
+    font-size: 20px;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+    color: #ffffff;
+    background-color: #e42527;
+    height: 70px;
+    width: 23%;
+    border: none;
+    border-radius: 50px;
+}
+#FAQ{
+    height: 650px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#FAQ>h1{
+    font-size: 40px;
+    width: 60%;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+     padding: 0px 60px 0px 60px;
+}
+#FAQ>div{
+   
+    height: 300px;
+    width: 60%;
+    scrollbar-width: none;
+    overflow: scroll;
+    
+}
+#FAQ>article{
+   
+    height: 40px;
+    width: 20%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+#FAQ>article div{
+    height: 12px;
+    width: 12px;
+    background-color: #b1b1b0;
+    border-radius: 50%;
+    
+}
+#FAQ>article div:hover{
+    background-color: black;
+    cursor: pointer;
+}
+#FAQ>div>section{
+    height: 100%;
+    width: 6250px;
+    display: flex;
+   
+}
+#FAQ>div>section>div{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    padding: 0px 60px 0px 60px;
+}
+#FAQ>div>section>div h3{
+    font-size: 25px;
+    
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+
+}
+#FAQ>div>section>div p{
+    font-size: 20px;
+    line-height: 29px;
+    letter-spacing: .6px;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+
+}
+footer{
+    height: 1250px;
+    background-color: #333;
+  
+}
+footer>div{
+    display: flex;
+    justify-content: space-between;
+      padding: 60px 25px 40px 25px;
+}
+footer>div>img{
+    height: 216px;
+    width: 360px;
+}
+footer>div>div{
+    /* border: 2px solid green; */
+    display: flex;
+    height: 508px;
+    width: 70%;
+    padding: 0px 10px 10px 30px;
+}
+footer>div>div article{
+    /* list-style-type: none; */
+    color: white;
+    /* border: 2px solid red; */
+    width: 33%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+footer>div>div article h4{
+    font-size: 16px;
+    /* padding-bottom: 8px; */
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+    
+
+}
+footer>div>div article hr{
+    border: 1.5px solid rgb(237, 217, 41);
+    width: 40px;
+   
+   
+}
+
+footer>div>div>article>div+div> span{
+    /* border: 2px solid; */
+    color: #cccccc;
+    letter-spacing: .6px;
+    font-size: 14px;
+    line-height: 33px;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+
+}
+footer>div>div >article>div+div> span:hover{
+    border-bottom: 1px solid lightgray;
+   color: white;
+   cursor: pointer;
+}
+footer>section{
+    /* border: 2px solid red; */
+    height: 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+      padding: 0px 25px 0px 25px;
+    border-top: 1px solid #cccccc;
+    border-bottom: 1px solid #cccccc;
+}
+footer>section>div{
+    display: flex;
+    gap: 20px;
+
+}
+footer>section>div img{
+    height: 50px;
+}
+footer>section>h2{
+    color: #fdd402;
+     font-size: 17px;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+}
+footer>article{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    color: white;
+    height: 199px;
+    border-bottom: 1px solid #cccccc;
+}
+footer>#se>div {
+  display: flex;
+  width: 550px;
+  
+  border-radius: 2px;
+  padding: 0px;
+  overflow: hidden;
+  box-shadow: 0 0 4px rgba(0,0,0,0.1);
+  height: 44px;
+}
+
+footer>#se>div input {
+  /* flex: 1; */
+  width: 100%;
+  padding: 12px 16px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  
+}
+
+footer>#se>div button {
+  background-color: #444;
+  color: white;
+  border: none;
+  width: 50px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+footer>#se>aside{
+    display: flex;
+    background-color: #444;
+    color: white;
+    width: 12%;
+    height: 45px;
+    justify-content: center;
+    align-items: center;
+
+}
+footer> #se{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+footer>div>aside>i{
+    font-size: 20px;
+    margin-right: 5px;
+}
+footer #lastt{
+    display: flex;
+    /* width: 60%; */
+    color: white;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+    
+
+   
+}
+footer #lastt p{
+    font-size: 11px;
+    color: white;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+}
+footer #lastt p:hover{
+    cursor: pointer;
+    color: blue;
+}
+footer>p{
+    font-size: 11px;
+    color: white;
+    font-family: 'Zoho_Puvi_Regular',sans-serif;
+    text-align: center;
+}
+
+/* .z{
+    
+   transform: translateY(20px);
+    animation-name: box;
+    animation-duration: 2s;
+    animation-iteration-count: 1;
+    animation-timing-function: ease;
+}
+@keyframes box{
+    from{
+        
+        transform: translateY(50px);
+       
+    }
+   
+    to{
+        
+        transform: translateY(20px);
+       
+    }
+} */
